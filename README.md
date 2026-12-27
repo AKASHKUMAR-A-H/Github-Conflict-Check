@@ -1,5 +1,5 @@
 # GitHub Conflict Check
-MLOps and DataOps Lab - Updated by Student B
+MLOps and DataOps Lab - Updated by Student B and Student C
 
 # Description
 This project demonstrates Git operations.
