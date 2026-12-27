@@ -3,4 +3,4 @@ def register(username, email, password):
     print("Username:", username)
     print("Email:", email)
 
-register("akash", "akash@gmail.com", "1234")
+register("akash", "akash@gmail.com", "1234")print("Modified by Student C")
