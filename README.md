@@ -1,5 +1,5 @@
 # GitHub Conflict Check
-MLOps and DataOps Lab - Exercise 2
+MLOps and DataOps Lab - Updated by Studen C
 
 # Description
 This project demonstrates Git operations.
